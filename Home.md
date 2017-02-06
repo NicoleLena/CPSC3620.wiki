@@ -5,4 +5,4 @@ Our group members are:
 * Nicole Michaud
 * Parth Patel
 * Stuart Jackson
-* Cory (how do you spell your last name)
+* Cory Redmon
