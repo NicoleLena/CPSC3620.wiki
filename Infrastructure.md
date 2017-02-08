@@ -4,6 +4,7 @@
 * OS: User defined per VM
 * Scheduler: 
 * Parallel File System: Ceph for VM block storage
+* CloudLab: working on it
 
 2nd choice: 
 * NICS Beacon 
@@ -11,6 +12,7 @@
 * OS: Linux
 * Scheduler: 
 * Batch System: Torque/Moab
+* CloudLab: working on it
 
 3rd choice:
 * U Nebraska, Lincoln Red
@@ -18,3 +20,4 @@
 * OS: CentOS 7
 * Scheduler:
 * Batch System: HTCondor
+* CloudLab: working on it
