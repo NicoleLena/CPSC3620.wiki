@@ -11,3 +11,10 @@
 * OS: Linux
 * Scheduler: 
 * Batch System: Torque/Moab
+
+3rd choice:
+* U Nebraska, Lincoln Red
+* Website: [unl.xsede.org](unl.xsede.org)
+* OS: CentOS 7
+* Scheduler:
+* Batch System: HTCondor
