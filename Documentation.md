@@ -1,19 +1,20 @@
 # JetStream
-## Group 14
-### Nicole Michaud, Parth Patel, Corey Redmon, Stuart Jackson
+## Group 14 - Nicole Michaud, Parth Patel, Corey Redmon, Stuart Jackson
 
 
-## Topology Diagram:
+### Topology Diagram:
 - A diagram describing the network topology and nodes' distribution for the CloudLab profile. If there are nodes from different CloudLab sites, they must be clearly noted. 
 
-## Topology Explanation:
+### Topology Explanation:
+![](http://i.imgur.com/2MLmyMY.png)
 
 The original Jetstream architecture has 3 sites so we created 3 sites in our topology as well. Each site has a certain number of nodes as well as a ctl node. 
 
-## Script:
+### Script:
 To create our script, we started with the OpenStack default profile. We found that script here: https://www.cloudlab.us/show-profile.php?uuid=f4a12de2-7fe9-11e4-afea-001143e453fe . We extended the OpenStack script to incorporate 3 sites to fit JetStream’s architecture. Our script works just as OpenStack does allowing an OpenStack instance with multiple nodes. A user can choose a different number of nodes for each of the 3 sites. Through the script, users are able to manage computation, storage, and networking resources to create a cloud that is comparable to JetStream.
 
-## Validation:
+### Validation:
 To validate our instantiation of JetStream, we ran Project 4’s code through the script. Since none of our group members had a fully functioning Project 4, we used a working portion of the code to prove that our script worked. 
-Instructions:
+
+### Instructions:
 When the CloudLab experiment is created, in step 2 parameterize the option “extra VM image URLs” should contain the url: 
