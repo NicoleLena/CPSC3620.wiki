@@ -20,3 +20,4 @@ To validate our instantiation of JetStream, we ran Project 4’s code through th
 
 ### Instructions:
 When the CloudLab experiment is created, in step 2 parameterize the option “extra VM image URLs” should contain the url: https://drive.google.com/open?id=0BzlaJrNssbADLTV3elJvcHUxN00
+Link to the cloud lab profile: https://www.cloudlab.us/p/3b4b2973-1b9d-11e7-ac8d-90e2ba22fee4 
