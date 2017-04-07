@@ -4,6 +4,7 @@
 
 ### Topology Diagram:
 ![](http://i.imgur.com/oxe6nIT.png)
+
 We have 3 sites, each with 2 nodes. We also have 1 ctl node.
 
 ### Topology Explanation:
