@@ -3,7 +3,8 @@
 
 
 ### Topology Diagram:
-- A diagram describing the network topology and nodes' distribution for the CloudLab profile. If there are nodes from different CloudLab sites, they must be clearly noted. 
+![](http://i.imgur.com/oxe6nIT.png)
+We have 3 sites, each with 2 nodes. We also have 1 ctl node.
 
 ### Topology Explanation:
 ![](http://i.imgur.com/2MLmyMY.png)
@@ -17,4 +18,4 @@ To create our script, we started with the OpenStack default profile. We found th
 To validate our instantiation of JetStream, we ran Project 4’s code through the script. Since none of our group members had a fully functioning Project 4, we used a working portion of the code to prove that our script worked. 
 
 ### Instructions:
-When the CloudLab experiment is created, in step 2 parameterize the option “extra VM image URLs” should contain the url: 
+When the CloudLab experiment is created, in step 2 parameterize the option “extra VM image URLs” should contain the url: https://drive.google.com/open?id=0BzlaJrNssbADLTV3elJvcHUxN00
