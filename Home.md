@@ -1,4 +1,4 @@
-Welcome to the CPSC3620 wiki!
+Welcome to the CPSC3620 Group 14 JetStream wiki!
 
 Our group members are:
 <br>
